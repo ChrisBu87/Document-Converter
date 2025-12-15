@@ -3,10 +3,10 @@ from docx import Document
 
 # --- CONFIGURATION ---
 # Path to the Word files
-SOURCE_FOLDER = r"C:\Meine Sachen\Chords\Transfer"
+SOURCE_FOLDER = r"{absolute path of your .docx source folder}"
 
 # Path where the text files should be saved
-DESTINATION_FOLDER = r"C:\Meine Sachen\Chords\Transfer\transferiert"
+DESTINATION_FOLDER = r"{absolute path of your destination folder}"
 
 def extract_headers(doc):
     """
